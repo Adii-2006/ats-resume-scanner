@@ -1,0 +1,8 @@
+{
+"name": "ATS-CHECKER",
+    "description": "ATS Resume Scanner",
+    "require": {
+        "smalot/pdfparser": "^2.0",
+        "phpoffice/phpword": "^1.0"
+    }
+}
